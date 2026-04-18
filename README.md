@@ -28,20 +28,16 @@ This project implements the full Assignment 2 requirements using **Bootstrap 5**
 interactive_product_gallery/
 ├── index.html
 ├── screenshots/
-│   └── assignment2-gallery.png
+│   └── Screenshot from 2026-04-18 23-26-07.png
 ├── script.js
 └── README.md
 ```
 
 ## Screenshot
 
-Save your attached screenshot in:
+Attached screenshot preview:
 
-- `screenshots/assignment2-gallery.png`
-
-Then it will render directly below:
-
-![Assignment 2 Product Gallery](./screenshots/assignment2-gallery.png)
+![Assignment 2 Product Gallery](./screenshots/Screenshot%20from%202026-04-18%2023-26-07.png)
 
 ## How to Run
 
